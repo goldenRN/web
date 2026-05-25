@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #3d4faa;
+  --brand-dark: #1f2a60;
+  --brand-soft: #e9edff;
+  --ink: #18223f;
+  --muted: #64748b;
+  --line: rgba(148, 163, 184, 0.2);
+  --panel: rgba(255, 255, 255, 0.9);
+  --font-body: 'Roboto', sans-serif;
+  --font-heading: 'Roboto Condensed', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.font-display {
+  font-family: var(--font-heading);
+}
+
+img {
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+.med-hero-carousel {
+  position: relative;
+  overflow: hidden;
+}
+
+.med-hero-carousel > .med-hero-slide {
+  display: none;
+}
+
+.med-hero-carousel > .med-hero-slide.is-active {
+  display: block;
+  animation: heroFade 0.5s ease;
+}
+
+@keyframes heroFade {
+  from {
+    opacity: 0.4;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.back-to-top {
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.site-legacy-wrap .container,
+.site-legacy-wrap .container-fluid {
+  position: relative;
+}
