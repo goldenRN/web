@@ -42,9 +42,22 @@ export default function Footer({ site }) {
           </div>
         </div>
       </footer>
-      <a href="#" className="back-to-top fixed bottom-5 right-5 z-40 h-12 w-12 rounded-full bg-[var(--brand)] text-white shadow-[0_16px_30px_rgba(61,79,170,0.35)] transition hover:-translate-y-0.5 hover:bg-[var(--brand-dark)]">
-        <i className="bi bi-arrow-up text-lg"></i>
-      </a>
+      <div className="fixed right-5 bottom-5 z-40 flex flex-col items-center gap-3">
+        <a
+          href="https://chat.sosmedica.mn"
+          aria-label="Open SOS Medica chat"
+          className="flex h-12 w-12 items-center justify-center rounded-full bg-white text-[var(--brand)] shadow-[0_16px_30px_rgba(15,23,42,0.18)] ring-1 ring-slate-200/80 transition hover:-translate-y-0.5 hover:bg-[var(--brand-soft)]"
+        >
+          <i className="bi bi-chat-dots-fill text-lg"></i>
+        </a>
+        <a
+          href="#"
+          aria-label="Back to top"
+          className="back-to-top h-12 w-12 rounded-full bg-[var(--brand)] text-white shadow-[0_16px_30px_rgba(61,79,170,0.35)] transition hover:-translate-y-0.5 hover:bg-[var(--brand-dark)]"
+        >
+          <i className="bi bi-arrow-up text-lg"></i>
+        </a>
+      </div>
     </>
   );
 }
