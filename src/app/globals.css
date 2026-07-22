@@ -69,6 +69,16 @@ button {
   display: none;
   align-items: center;
   justify-content: center;
+  position: fixed;
+  right: 1.25rem !important;
+  bottom: 6.5rem !important;
+  z-index: 40;
+}
+
+@media (min-width: 640px) {
+  .back-to-top {
+    bottom: 7rem !important;
+  }
 }
 
 .site-legacy-wrap .container,
